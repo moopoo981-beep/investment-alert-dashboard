@@ -75,7 +75,7 @@
     "type": "stock",
     "average_cost": null,
     "buy_target_price": null,
-    "current_price": 50.75,
+    "current_price": 50.0,
     "yf_symbol": "CPALL.BK",
     "note": "Thai stock"
   },
@@ -125,7 +125,7 @@
     "type": "stock",
     "average_cost": null,
     "buy_target_price": null,
-    "current_price": 90.07,
+    "current_price": 101.12,
     "yf_symbol": "SNDK",
     "note": "Memory / storage"
   }
