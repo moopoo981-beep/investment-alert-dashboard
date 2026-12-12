@@ -1,28 +1,6 @@
 [
   {
-    "time": "2026-12-11 16:06:46",
-    "news_title": "Intel (INTC) Receives a Rating Update from a Top Analyst - The Globe and Mail",
-    "source": "The Globe and Mail",
-    "impact_level": "Low",
-    "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
-    "action_recommendation": "รอดูสถานการณ์",
-    "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNVRKRXBKS1VzaTRua0UxbkdCb0VtV2pEZWpzTUY5ZXh3TWFraW9kd1p6N3lQRGl2bG4wbWpVRy1FNk4xcXdxNjBtXzFlV1Z6VjlhakxUSzl2OEc4MHlHeUVyR1JfVjZkSDVGZFE0UGNsNE1yczFRR2tGeUlsNmZ3YU1mS3hmVjJjamQ0RGZlbEJ4NUszR2M3NFBQb2lLMWFjS2hwWldxbDlRMmxNd0tlaGFuY1cyZHNFZ2sxVWczNDBIMWZRa1J1WUtlbnlmNWE0QWxLWTFB?oc=5"
-  },
-  {
-    "time": "2026-12-11 16:06:46",
-    "news_title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares - Yahoo Finance",
-    "source": "Yahoo Finance",
-    "impact_level": "Low",
-    "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
-    "action_recommendation": "รอดูสถานการณ์",
-    "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5"
-  },
-  {
-    "time": "2026-12-11 16:06:46",
+    "time": "2026-12-12 15:23:25",
     "news_title": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq",
     "source": "Nasdaq",
     "impact_level": "Low",
@@ -33,7 +11,29 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdERieVlGdktkdDZUSzBLTUJsMlA5OWl0YTVFOWx4UWN3RFNMaUtqcXBpRlRmNHpRS05PWXh1Q0VYbU9Ic2ozVldfMHBBMDVPYUctSTJuZ3NVZVJGMHpqdzNGTFBUVENsMDU2MWV2bEMtVG5GVmFwa19HcHNCNUlhM1RmclpzNFJsZWlLNVpHaVA0VFd0eVhqZHcyNTQxZmVrZG9yV2Z1czlnWmtwLVhQd2dLOA?oc=5"
   },
   {
-    "time": "2026-12-11 16:06:46",
+    "time": "2026-12-12 15:23:25",
+    "news_title": "Intel (INTC) Receives a Rating Update from a Top Analyst - The Globe and Mail",
+    "source": "The Globe and Mail",
+    "impact_level": "Low",
+    "affected_assets": [],
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
+    "action_recommendation": "รอดูสถานการณ์",
+    "trigger_alert": false,
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNVRKRXBKS1VzaTRua0UxbkdCb0VtV2pEZWpzTUY5ZXh3TWFraW9kd1p6N3lQRGl2bG4wbWpVRy1FNk4xcXdxNjBtXzFlV1Z6VjlhakxUSzl2OEc4MHlHeUVyR1JfVjZkSDVGZFE0UGNsNE1yczFRR2tGeUlsNmZ3YU1mS3hmVjJjamQ0RGZlbEJ4NUszR2M3NFBQb2lLMWFjS2hwWldxbDlRMmxNd0tlaGFuY1cyZHNFZ2sxVWczNDBIMWZRa1J1WUtlbnlmNWE0QWxLWTFB?oc=5"
+  },
+  {
+    "time": "2026-12-12 15:23:25",
+    "news_title": "Prediction: AMD Stock Could Rally 58% as Analysts Maintain Strong Buy Rating - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "impact_level": "Low",
+    "affected_assets": [],
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
+    "action_recommendation": "รอดูสถานการณ์",
+    "trigger_alert": false,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWkxOdU01SzNIV196RU9WazhvcnhyeGs0QlJBdW5neUg5SzRwOVBYd0d1R25UbXpvTnBndlNCWGowNGpEbGpJRGJqQjFON1p6WUNNMkRJOUxjVDZDSWRHZWMzSm5HNk1CWFZDc3ZFcEwzVW9UQWtLVUhTSUNsR0dZVG05T1BDOUY3Wl9lMzludUU1NDRUc2J4ektoVkEwUQ?oc=5"
+  },
+  {
+    "time": "2026-12-12 15:23:25",
     "news_title": "Nvidia stock loses all gains from Huang's return: what's next for NVDA in 2027? - Invezz",
     "source": "Invezz",
     "impact_level": "Low",
@@ -44,47 +44,47 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSU5wblhKUTYyVElWTG9aczVPeEdrV2RlRzY3U0JLSEZyRDlCdHJsWVV6Q1RqMnEwRHNqN1lUZDVQZlFZUEZxdThzTVRfaFZXcnhyWFIxS0h6eGkwU2F1TThhNDduRlhSam5xaXV4QnVidW1ZTjEzeEF3ckVnS0F5aFNBVm5RYk81amFyTmk0SmxXZHlFcThiYVlieWZpZTN6dTczS3VFY19YQ1RMSHk1N0I5VEk?oc=5"
   },
   {
-    "time": "2026-12-11 16:06:46",
-    "news_title": "Intel Stock (NASDAQ:INTC) Gains Despite Dire Predictions About PC Market - TipRanks",
-    "source": "TipRanks",
+    "time": "2026-12-12 15:23:25",
+    "news_title": "Nvidia Earnings Preview: NVDA’s First Test of the Post Jenson Huang Era - www.stonex.com",
+    "source": "www.stonex.com",
     "impact_level": "Low",
     "affected_assets": [],
     "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
     "action_recommendation": "รอดูสถานการณ์",
     "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzJjUW5xMm9ScXpaVEoxS3lEZk9zcDFjNHh6YWxIOU1YeDJpYmZscm1DMjhhdmd1OGxyRTJpLTdGZlcwc3hXSHpndmFfbVNWM0dEYWRqYVM0SFluYkxIWG9TZHQ0a2RpZWpINDFqeDJwLXVPYmpEdjYxWFpwU2p6dHZKZTh1b0JlcDJ3cmR5aC10MDNUQW04V3hrQm1uS0F2?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWxOcHotbmtwS1FsYWZacGppZW9FQkRlbkQ5QlFhR2RtNzNTQlIyNG43OENfZ3Y5Qi1rSlo5Ni1ZR0tMbFlBdnlPWXc4RFN6aTI0NHZXeU5pZ01JaUZqQzdYT1RNWlhMUnBsNHhNMjBjR3QydDEyMVpCcmlMSmhqamJSNnZhMUd2WGlYOUdwVUdJeEpHd2RYYWdXWXR2OWljc0hqQ0RrcUFmaTRfTXRxN1NqQjk3WENlb1E?oc=5"
   },
   {
-    "time": "2026-12-11 16:06:46",
+    "time": "2026-12-12 15:23:26",
     "news_title": "Nvidia Stock Rises On Report. Board Says No To CEO Return Bid. - Investor's Business Daily",
     "source": "Investor's Business Daily",
     "impact_level": "Low",
     "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
     "action_recommendation": "รอดูสถานการณ์",
     "trigger_alert": false,
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEx5ajRyZTctMzlRWGYyelF2RHNJcEEzd3I5alJ1YktQb1NqcFgxR3NPZVpMZUFMZzdhVTlMRkxxRG5kZVBhcG1qNTMwYlEybVN5NVhUazJYX0NPUVVHc1E1Mms5SXVuWHZVakZBZ0M5ZU56U01fRzZxVjBGeEEzcU9WU0phOXc0S0I0dHNBdUNPNC16?oc=5"
   },
   {
-    "time": "2026-12-11 16:06:47",
-    "news_title": "AMD Stock Earnings Estimates Lowered by Northland Securities - MarketBeat",
-    "source": "MarketBeat",
+    "time": "2026-12-12 15:23:26",
+    "news_title": "Intel Stock (NASDAQ:INTC) Gains Despite Dire Predictions About PC Market - TipRanks",
+    "source": "TipRanks",
     "impact_level": "Low",
     "affected_assets": [],
     "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
     "action_recommendation": "รอดูสถานการณ์",
     "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUZpdHVyV1YwUndxeFBQUnJUN1lMVWFzWjQxM3RlS3drODdmUXI2THNXV1ZLZkgzYmhmVC1mb0lYeTJqbEhaSXU4cEYwWmR6cXFkZThwY1g1dzFnNU1OelAtc1V1RDhPRjFTd3VjYkJkS0gxUF9vV3FqNHhyU1RnbmhKUjBOb09WeVl3VnRvRHF0N2JDa2dFakFZY0dCTEEyQUM5MFlDbzNKMFZhRC1xN2V5ZjBuWWMxMnFxM0NZN2tOdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzJjUW5xMm9ScXpaVEoxS3lEZk9zcDFjNHh6YWxIOU1YeDJpYmZscm1DMjhhdmd1OGxyRTJpLTdGZlcwc3hXSHpndmFfbVNWM0dEYWRqYVM0SFluYkxIWG9TZHQ0a2RpZWpINDFqeDJwLXVPYmpEdjYxWFpwU2p6dHZKZTh1b0JlcDJ3cmR5aC10MDNUQW04V3hrQm1uS0F2?oc=5"
   },
   {
-    "time": "2026-12-11 16:06:47",
-    "news_title": "Jim Cramer Says Analysts Who Downgrade Nvidia Stock After Q3 Earnings Will Be Sorry: ‘You Will Look Like an Idiot’ - Benzinga",
-    "source": "Benzinga",
+    "time": "2026-12-12 15:23:26",
+    "news_title": "Going Into Earnings, Is Nvidia Stock a Buy, a Sell, or Fairly Valued? - Morningstar",
+    "source": "Morningstar",
     "impact_level": "Low",
     "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
     "action_recommendation": "รอดูสถานการณ์",
     "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTzBYaUhqRHFVWlpITEtYSzI2eDFSX0R2Q2FLUmNKSkpEMHpUOTNNSWRkeDlZRzlhV0RqR3Buazg1TmU5a3VrMDYzT0FpeHNQVTkwNjdkNmNqWnJuaDBQQ2FxOHNaUGVlR1BiQW55WG5feXpmeG5JaDY0ODVkdHRpNHp6WTMzU0J1cDVpcFFPSm1sbklLZWNkWmhqaDVjYmNhbGp6RXpnMEdHU3diYkZlekxkbG1JRkxzdWFESmxBbW5FelRXVEgyVFNEVkk2NkQ0QngtNnpMQ2pnZkdjQ3JrZEpoYW5fcHNXZU9idEhmYm50ZW9HRHNkaS03MGs1aGJGX1pscmh3OA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0VOQm9kVnMtUWdwakFBUWNBU25nU3Z1ZzJfcjE0c1FIRndqRXJiV3VKNGV1S1VhTzc2aGdfaXBmZENTR00wdmlWa1RLR2hmNVlQTW5vMmtLa1JSSU5wMzE4SEk3ei1JX2FFN0k3eFFRNzRJX1RXQ2NsMC04TU9RTDVvd3Y5NE1vTE8yWlI2ODZHMkpQQXJvLXBGWDFyUjQ?oc=5"
   }
 ]
