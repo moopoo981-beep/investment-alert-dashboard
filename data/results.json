@@ -1,28 +1,17 @@
 [
   {
-    "time": "2026-12-30 07:39:56",
+    "time": "2026-12-31 07:43:58",
     "news_title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - 24/7 Wall St.",
     "source": "24/7 Wall St.",
     "impact_level": "Low",
     "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
     "action_recommendation": "รอดูสถานการณ์",
     "trigger_alert": false,
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW5BMnNlT3h4di1rdHRxT2dGd1VlV1FVbmZnbW1VQlJHNThjUjBCcDJuV0tGOVVJd0o4M2tqS1c0NlpxMUpkc3dMN20tTGZzQjcwVFowX2VUSWJsdXI3VWs0U3I3WFRPaFR6S0ttQXU2UVZrQ29wTnRZTFdZX282WENYRENsMm13MU13NTRMTGFFOGFNZ0U2c0lwekwzWENPcGxvRkdn?oc=5"
   },
   {
-    "time": "2026-12-30 07:39:56",
-    "news_title": "AMD Stock Quote Price and Forecast - CNN",
-    "source": "CNN",
-    "impact_level": "Low",
-    "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
-    "action_recommendation": "รอดูสถานการณ์",
-    "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBndUxfbjJEeVZYMi1wd2lPajZ3LTVYZkF0NVZ2Q1RuNDBPWkhGN184UlFoQ09FdmNBdl8wNFYtMURTNUU0Qm14aWVwcXFuV28?oc=5"
-  },
-  {
-    "time": "2026-12-30 07:39:56",
+    "time": "2026-12-31 07:43:58",
     "news_title": "AMD Stock $481: Even the Lowest Analyst Target Is Higher - FinanceFeeds",
     "source": "FinanceFeeds",
     "impact_level": "Low",
@@ -33,18 +22,40 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXVyM1pxR2hBYUNfUktVTmRudjdLM3FrLTl0N0Ryc09JUm1VWHNuWHFiWlFlM2FBbTExTlRLNFR0ZVk5SE5sWVhMeVVCUmpVX0dQeW14Ql96dnRLTzBrZWdXY1ZibVZmd2RXYktNOWd1NzFxQkNicGtGZHZxNVRyQWJkUWkxaVlWX081LXFrd0lRc0U4ZExEVG02Y3BvaUE?oc=5"
   },
   {
-    "time": "2026-12-30 07:39:56",
+    "time": "2026-12-31 07:43:58",
     "news_title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares - Yahoo Finance",
     "source": "Yahoo Finance",
     "impact_level": "Low",
     "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}",
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
     "action_recommendation": "รอดูสถานการณ์",
     "trigger_alert": false,
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5"
   },
   {
-    "time": "2026-12-30 07:39:57",
+    "time": "2026-12-31 07:43:58",
+    "news_title": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq",
+    "source": "Nasdaq",
+    "impact_level": "Low",
+    "affected_assets": [],
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
+    "action_recommendation": "รอดูสถานการณ์",
+    "trigger_alert": false,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdERieVlGdktkdDZUSzBLTUJsMlA5OWl0YTVFOWx4UWN3RFNMaUtqcXBpRlRmNHpRS05PWXh1Q0VYbU9Ic2ozVldfMHBBMDVPYUctSTJuZ3NVZVJGMHpqdzNGTFBUVENsMDU2MWV2bEMtVG5GVmFwa19HcHNCNUlhM1RmclpzNFJsZWlLNVpHaVA0VFd0eVhqZHcyNTQxZmVrZG9yV2Z1czlnWmtwLVhQd2dLOA?oc=5"
+  },
+  {
+    "time": "2026-12-31 07:43:58",
+    "news_title": "SanDisk Is Down 11% in a Week as Memory Stocks Slide but Still Up 190% This Year. What Will It Take to Get SNDK Stock Back to $95? - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "impact_level": "Low",
+    "affected_assets": [],
+    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
+    "action_recommendation": "รอดูสถานการณ์",
+    "trigger_alert": false,
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPd0x5Uk5WVVc1aWEtTUV3UFFrNWxCaXNUdTc0RUpDZmxLWDkzRjZBZXFrMkN0bEJJX05nM1k1b3FaN05RR2hFM052MmFZUDFQR2tsWERRYmlEb1l3V3Zqb05XanMtRE5IYThCbEF4UFdRT0lwQzJwaXFiMFRxLXQ5YVBrVTlkMzNRZ1ZXZGNoblVBVmpDMHA3TU0zSHZ5bGtHQTdJLXlRMlNqaHh4SUZlcEhjWVd3Ykx6M1NOZWhxcTFaRl84NHFiRXFxSUxaejBrdlRhRDR5c2RpeGJTem9vM0hJSHBUTzZmMURjLUZLbWJCNzRSM3JWYXlIdm1kZw?oc=5"
+  },
+  {
+    "time": "2026-12-31 07:43:58",
     "news_title": "Markets Brief: A Big Week Ahead As Nvidia to Report Earnings, Anthropic to Debut IPO - Morningstar",
     "source": "Morningstar",
     "impact_level": "Low",
@@ -55,7 +66,7 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWHZBZ2hibWdUVk1Lc2VHbGVIb0N6bWw1cG9zQXEzbzZNNDNYdnRHWFo1T283T3h2elUtWGpzWG5KQ2U1dXYtZ3o0bmN4djFadDhNUmFEU2xEM1hfeVBoVHJySGVkTnNCYXpLZ3pOdU9TSUI2ZjNyVFI1aHV3SlFkWm1UdlBoNWtHSmo2NnJRVm14TWg4dGNVTGVaaHAwY0YxQXBUaGljRE1iV1hLQmJPdVVfM2hnSUk?oc=5"
   },
   {
-    "time": "2026-12-30 07:39:57",
+    "time": "2026-12-31 07:43:58",
     "news_title": "Intel stock plunges 21% as chipmaker blames PC slowdown for weak guidance - CNBC",
     "source": "CNBC",
     "impact_level": "Low",
@@ -66,18 +77,7 @@
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlczFWcC1WVTdsdENmNVdsNnJpczI0SzZqRkZuel9NLTdsUG85UlJDVEV4NllwUmRUXy1QZGV6ci1BamdFQTVtQ2hlelhiR21LNzJsQ2dCSzdTc1JCQUdDVU90bGY2a3hIeldPa043TnYtelgtZFh2b04xblrSAYIBQVVfeXFMT0lPRHpDdlR4ZlpnZWc1SS1mTHNjZGE3VVItSnA5bndoU3ByQVFPa2Rzakx2QlFoWW52ZVM1dF9aWjdlczFEby05eHhwaEQ5YllseUJlbjkwRzNva0VWdkM0Tkp3a2tZcTZydktHUXdmZEZwamdwMTBuUUNwY3hDZHRDZw?oc=5"
   },
   {
-    "time": "2026-12-30 07:39:57",
-    "news_title": "Sandisk’s Contracts Nearly Match Its Market Cap as SNDK Stock Is Down 70% - 24/7 Wall St.",
-    "source": "24/7 Wall St.",
-    "impact_level": "Low",
-    "affected_assets": [],
-    "analysis_summary": "วิเคราะห์ข่าวนี้ไม่สำเร็จ: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'service': 'generativelanguage.googleapis.com', 'method': 'google.ai.generativelanguage.v1.GenerativeService.GenerateContent'}}]}}",
-    "action_recommendation": "รอดูสถานการณ์",
-    "trigger_alert": false,
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3FScTZzUkpXOS05LTB5TTVzNzNNQ0dxcTZ1QWYwaVBxemh4U2Y2ellST3VEcUNSVk9ab3NFb0FwZnI4OVZjZHRnLTdFd3o2UnN3TnRsRTU3MlU0WnpiMkVvVDV4RWYxWnMwNW1acmU0Xy1TcHo1bW9McGdheWFleHo3alUzUzRoYzZlRnFvUHZCcUdoa0txYVlfb3p1VE1uVnhQT05MMlI4TW9sWHNfU19aY1lOUQ?oc=5"
-  },
-  {
-    "time": "2026-12-30 07:39:57",
+    "time": "2026-12-31 07:43:58",
     "news_title": "NVDA Stock Price Forecast — Top Analysts Give Multiple Downgrades Ahead of November 17 Earnings amid CEO Jensen Huang Fiasco - Yahoo Finance",
     "source": "Yahoo Finance",
     "impact_level": "Low",
